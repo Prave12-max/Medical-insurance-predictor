@@ -1,0 +1,17 @@
+flask==3.1.3
+flask-cors==6.0.5
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.5.2
+joblib==1.5.3
+xgboost==2.1.3
+matplotlib==3.9.2
+seaborn==0.13.2
+gunicorn==23.0.0
+
+# NOTE: If you retrain the model in a different environment, make sure the
+# scikit-learn / xgboost versions used for training match the versions
+# installed here, otherwise joblib may fail to unpickle model.pkl correctly.
+# Recommended: run "pip install -r requirements.txt" FIRST, then run
+# "python train_model.py" in that same environment to regenerate model.pkl
+# with matching versions before deploying.
